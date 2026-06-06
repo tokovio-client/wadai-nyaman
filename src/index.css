@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-serif: 'Playfair Display', Georgia, serif;
+  --font-mono: 'JetBrains Mono', monospace;
+  
+  --color-bakery-gold: #d98218;
+  --color-bakery-gold-dark: #b8690e;
+  --color-bakery-amber: #df9524;
+  --color-bakery-dark: #402202;
+  --color-bakery-dark-muted: #613e16;
+  --color-bakery-light: #fdfcf9;
+  --color-bakery-accent: #a87843;
+}
+
+/* Base resets & custom animations */
+body {
+  background-color: var(--color-bakery-light);
+  color: var(--color-bakery-dark);
+}
+
+/* Custom fade scroll snap for categories selection */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

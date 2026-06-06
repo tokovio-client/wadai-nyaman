@@ -1,0 +1,6 @@
+{
+  "name": "Wadai Nyaman Bakery",
+  "description": "Artisanal bakery website featuring traditional and modern cakes, pastries, breads, and an interactive WhatsApp order system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
